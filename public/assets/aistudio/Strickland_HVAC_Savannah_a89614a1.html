@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Strickland HVAC Company Inc — Savannah, GA</title>
+<meta name="description" content="Strickland HVAC Company Inc in Savannah, GA. Rated 5.0 from 82 Google reviews. Open 24 hours. Call or text 912-658-2585.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2239; --navy2:#102f4c; --ink:#132433; --paper:#f7f3ea; --paper2:#efe7d7;
+  --brass:#b98a3e; --brass2:#d3ab63; --line:rgba(19,36,51,.16); --muted:rgba(19,36,51,.68);
+  --faint:rgba(19,36,51,.52); --card:#fffdf7; --err:#a63a2c; --ok:#2e6b4f;
+  --shadow:0 24px 60px rgba(11,34,57,.16),0 4px 14px rgba(11,34,57,.08);
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#eef2f4;--paper:#0a1a2b;--paper2:#0e2438;--line:rgba(238,242,244,.18);
+  --muted:rgba(238,242,244,.72);--faint:rgba(238,242,244,.55);--card:#10273e;
+  --shadow:0 24px 60px rgba(0,0,0,.45),0 4px 14px rgba(0,0,0,.3)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.55;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img,svg{display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brass2);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);line-height:1.04;margin:0;font-weight:600;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,5vw,3.1rem)}
+p{margin:0}
+.eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.lede{color:var(--muted);font-size:1.06rem;max-width:56ch}
+section{padding:clamp(56px,9vw,96px) 0}
+
+/* concept bar */
+.concept{background:var(--navy);color:#e9e2d2;font-size:.82rem}
+.concept .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:9px 0}
+.concept b{color:var(--brass2)}
+.concept button{background:none;border:1px solid rgba(233,226,210,.4);color:inherit;border-radius:999px;
+  min-width:36px;min-height:36px;font-size:1rem;line-height:1;flex:none}
+.concept[hidden]{display:none}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 92%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.mono{width:44px;height:44px;flex:none;border:1.5px solid var(--brass);border-radius:22px 22px 6px 6px;
+  display:grid;place-items:center;font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--brass)}
+.brand .name{font-family:var(--serif);font-size:1.45rem;font-weight:700;line-height:1}
+.brand .sub{font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--faint)}
+nav{display:flex;gap:26px;font-size:.92rem;font-weight:600}
+nav a{text-decoration:none;color:var(--muted);padding:10px 2px}
+nav a:hover{color:var(--ink)}
+.head-actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;
+  padding:13px 24px;font-weight:700;font-size:.96rem;text-decoration:none;border:1.5px solid transparent;
+  min-height:48px;transition:transform .18s ease,background .18s ease}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-brass{background:var(--brass);color:#fff}
+.btn-brass:hover{background:#a37a33}
+.btn-navy{background:var(--navy);color:#f3ecdc}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--brass)}
+.head .btn{padding:10px 20px;min-height:44px}
+@media(max-width:900px){nav{display:none}.head .btn-ghost{display:none}}
+@media(max-width:520px){.brand .sub{display:none}.head .btn{padding:10px 16px}}
+
+/* hero */
+.hero{padding:clamp(40px,7vw,76px) 0 clamp(48px,7vw,80px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -12% -46% auto;width:560px;height:560px;border-radius:50%;
+  border:1px solid color-mix(in srgb,var(--brass) 34%,transparent);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:auto -6% -38% auto;width:400px;height:400px;border-radius:50%;
+  border:1px solid color-mix(in srgb,var(--brass) 22%,transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,64px);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2.9rem,7.4vw,5rem);margin:14px 0 18px}
+.hero h1 em{font-style:italic;color:var(--brass)}
+.trustline{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);
+  border-radius:999px;padding:9px 16px;font-weight:700;font-size:.92rem;min-height:40px}
+.pill svg{width:17px;height:17px;color:var(--brass)}
+.pill .dim{color:var(--faint);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.copyrow{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:.95rem;color:var(--muted);flex-wrap:wrap}
+.copyrow a{font-weight:800;color:var(--ink);text-decoration:none;padding:8px 0}
+.copybtn{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:38px;
+  font-size:.84rem;font-weight:700;color:var(--muted);display:inline-flex;gap:7px;align-items:center}
+.copybtn svg{width:15px;height:15px}
+.copybtn.done{color:var(--ok);border-color:var(--ok)}
+
+/* arched photo placeholder */
+.arch{position:relative}
+.arch-frame{border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid var(--line);
+  background:linear-gradient(165deg,var(--navy2),var(--navy) 58%,#071726);aspect-ratio:4/4.7;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#e9e2d2;text-align:center;padding:36px}
+.arch-frame .ring{width:118px;height:118px;border:1.5px solid rgba(211,171,99,.65);border-radius:59px 59px 12px 12px;
+  display:grid;place-items:center;font-family:var(--serif);font-size:3.4rem;font-weight:700;color:var(--brass2)}
+.arch-frame .ph-t{font-family:var(--serif);font-size:1.5rem;font-weight:600}
+.arch-frame .ph-s{font-size:.86rem;color:rgba(233,226,210,.66);max-width:30ch}
+.arch-badge{position:absolute;left:-14px;bottom:34px;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;display:flex;gap:14px;align-items:center}
+.arch-badge .big{font-family:var(--serif);font-size:2.1rem;font-weight:700;line-height:1}
+.arch-badge .stars{color:var(--brass);letter-spacing:2px;font-size:.9rem}
+.arch-badge .cap{font-size:.78rem;color:var(--faint);font-weight:600}
+.arch-badge .div{width:1px;align-self:stretch;background:var(--line)}
+.arch-badge .hrs{font-weight:800;font-size:.95rem}
+.arch-badge .hrs span{display:block;font-size:.78rem;color:var(--faint);font-weight:600}
+@media(max-width:860px){
+  .hero{padding-top:24px}
+  .hero h1{font-size:2.6rem;margin:10px 0 14px}
+  .trustline{margin:16px 0 20px}
+  .hero-grid{grid-template-columns:1fr}
+  .arch{max-width:440px;margin-inline:auto;width:100%}
+  .arch-frame{aspect-ratio:4/3.4}
+  .arch-badge{left:12px;bottom:16px}
+}
+
+/* trust strip */
+.strip{border-block:1px solid var(--line);background:var(--card)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip .cell{padding:22px 18px;display:flex;gap:13px;align-items:flex-start}
+.strip .cell+.cell{border-left:1px solid var(--line)}
+.strip svg{width:24px;height:24px;color:var(--brass);flex:none;margin-top:2px}
+.strip b{display:block;font-size:.98rem}
+.strip span{font-size:.86rem;color:var(--faint)}
+@media(max-width:860px){.strip .wrap{grid-template-columns:1fr 1fr}
+  .strip .cell:nth-child(3){border-left:none}.strip .cell:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:460px){.strip .wrap{grid-template-columns:1fr}
+  .strip .cell+.cell{border-left:none;border-top:1px solid var(--line)}}
+
+/* problem picker */
+.sec-head{max-width:640px;margin-bottom:36px}
+.sec-head h2{margin:10px 0 12px}
+.symptoms{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.symptom{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:22px;color:var(--ink);min-height:44px;transition:border-color .18s ease}
+.symptom:hover{border-color:var(--brass)}
+.symptom svg{width:26px;height:26px;color:var(--brass);margin-bottom:12px}
+.symptom b{display:block;font-size:1.02rem;margin-bottom:4px}
+.symptom span{font-size:.9rem;color:var(--muted)}
+.symptom .go{display:block;margin-top:12px;font-size:.85rem;font-weight:800;color:var(--brass)}
+@media(max-width:860px){.symptoms{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.symptoms{grid-template-columns:1fr}}
+
+/* services */
+.services{background:var(--navy);color:#eef0ea}
+.services .lede{color:rgba(238,240,234,.68)}
+.services .eyebrow{color:var(--brass2)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(238,240,234,.18)}
+.svc{padding:34px 30px 38px 0;border-bottom:1px solid rgba(238,240,234,.18)}
+.svc+.svc{border-left:1px solid rgba(238,240,234,.18);padding-left:30px}
+.svc .num{font-family:var(--serif);font-style:italic;color:var(--brass2);font-size:1.1rem}
+.svc h3{font-size:1.9rem;margin:10px 0 10px}
+.svc p{color:rgba(238,240,234,.7);font-size:.96rem}
+.svc ul{list-style:none;margin:18px 0 22px;padding:0;display:grid;gap:9px;font-size:.93rem}
+.svc li{display:flex;gap:10px;align-items:flex-start}
+.svc li svg{width:17px;height:17px;color:var(--brass2);flex:none;margin-top:3px}
+.svc .btn{border-color:rgba(238,240,234,.4);color:#eef0ea}
+.svc .btn:hover{border-color:var(--brass2)}
+@media(max-width:860px){.svc-grid{grid-template-columns:1fr}
+  .svc{padding:28px 0}.svc+.svc{border-left:none;padding-left:0}}
+
+/* steps + proof */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:step}
+.step{border-top:2px solid var(--brass);padding-top:20px}
+.step .n{font-family:var(--serif);font-size:2.6rem;font-weight:700;color:var(--brass);line-height:1}
+.step h3{font-size:1.55rem;margin:8px 0 8px}
+.step p{color:var(--muted);font-size:.96rem}
+@media(max-width:760px){.steps{grid-template-columns:1fr;gap:22px}}
+.proof{margin-top:clamp(48px,7vw,72px);background:var(--card);border:1px solid var(--line);
+  border-radius:24px;padding:clamp(28px,5vw,48px);display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.proof h2{font-size:clamp(1.9rem,4.4vw,2.7rem)}
+.proof .lede{margin-top:12px}
+.counts{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.count{padding:18px 20px}
+.count:nth-child(odd){border-right:1px solid var(--line)}
+.count:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.count .v{font-family:var(--serif);font-size:2.5rem;font-weight:700;line-height:1;color:var(--navy)}
+@media(prefers-color-scheme:dark){.count .v{color:var(--brass2)}}
+.count .k{font-size:.84rem;color:var(--faint);font-weight:600;margin-top:6px}
+@media(max-width:820px){.proof{grid-template-columns:1fr}}
+
+/* booking */
+.book{background:var(--paper2)}
+@media(prefers-color-scheme:dark){.book{background:var(--paper2)}}
+.book-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(28px,5vw,60px);align-items:start}
+.area-chip{display:inline-flex;align-items:center;gap:9px;border:1.5px solid var(--brass);color:var(--ink);
+  border-radius:999px;padding:10px 18px;font-weight:800;margin-top:22px;background:var(--card)}
+.area-chip svg{width:18px;height:18px;color:var(--brass)}
+.book-side ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.book-side li{display:flex;gap:12px;color:var(--muted);font-size:.97rem}
+.book-side li svg{width:20px;height:20px;color:var(--brass);flex:none;margin-top:2px}
+.book-side b{color:var(--ink)}
+form{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);
+  padding:clamp(24px,4vw,38px)}
+form h3{font-size:1.9rem;margin-bottom:6px}
+form .sub{color:var(--muted);font-size:.94rem;margin-bottom:22px}
+fieldset{border:0;margin:0 0 20px;padding:0}
+legend{font-weight:800;font-size:.9rem;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;
+  padding:11px 17px;font-weight:700;font-size:.92rem;min-height:44px}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#f3ecdc}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:grid;gap:7px}
+.field.full{grid-column:1/-1}
+label{font-weight:800;font-size:.9rem}
+input[type=text],input[type=tel],textarea{font:inherit;color:var(--ink);background:var(--paper);
+  border:1.5px solid var(--line);border-radius:12px;padding:13px 15px;min-height:50px;width:100%}
+textarea{resize:vertical;min-height:84px}
+input[aria-invalid=true],textarea[aria-invalid=true]{border-color:var(--err)}
+.hint{font-size:.82rem;color:var(--faint)}
+.error{display:none;font-size:.86rem;color:var(--err);font-weight:700}
+.error.show{display:block}
+.consent{display:flex;gap:12px;align-items:flex-start;margin:20px 0;font-size:.88rem;color:var(--muted);cursor:pointer}
+.consent input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--navy)}
+form .btn{width:100%}
+.form-note{font-size:.84rem;color:var(--faint);text-align:center;margin-top:14px}
+.prepared{display:none;margin-top:20px;border:1.5px solid var(--ok);border-radius:16px;padding:18px}
+.prepared.show{display:block}
+.prepared b{color:var(--ok)}
+.prepared pre{white-space:pre-wrap;font:inherit;font-size:.92rem;background:var(--paper);
+  border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.prepared .row{display:flex;gap:10px;flex-wrap:wrap}
+.prepared .btn{width:auto;flex:1}
+@media(max-width:900px){.book-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.fields{grid-template-columns:1fr}}
+
+/* faq */
+.faq-list{border-top:1px solid var(--line);max-width:820px}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:0;color:var(--ink);text-align:left;display:flex;
+  justify-content:space-between;align-items:center;gap:18px;padding:22px 2px;min-height:56px;
+  font-family:var(--serif);font-size:1.35rem;font-weight:600}
+.faq-q .ic{flex:none;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;
+  display:grid;place-items:center;transition:transform .25s ease}
+.faq-q .ic svg{width:16px;height:16px;color:var(--brass)}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a>div{overflow:hidden}
+.faq-a p{color:var(--muted);padding:0 2px 24px;max-width:66ch}
+
+/* final cta + footer */
+.final{background:var(--navy);color:#eef0ea;text-align:center;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;left:50%;top:-320px;transform:translateX(-50%);
+  width:640px;height:640px;border-radius:50%;border:1px solid rgba(211,171,99,.35)}
+.final::after{content:"";position:absolute;left:50%;top:-240px;transform:translateX(-50%);
+  width:480px;height:480px;border-radius:50%;border:1px solid rgba(211,171,99,.2)}
+.final .wrap{position:relative;z-index:1}
+.final h2{font-size:clamp(2.4rem,6vw,4rem);max-width:18ch;margin:12px auto 16px}
+.final h2 em{font-style:italic;color:var(--brass2)}
+.final .lede{margin-inline:auto;color:rgba(238,240,234,.72)}
+.final .hero-cta{justify-content:center;margin-top:30px}
+.final .btn-ghost{border-color:rgba(238,240,234,.45);color:#eef0ea}
+footer{background:#071726;color:rgba(238,240,234,.78);padding:56px 0 110px;font-size:.93rem}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:36px}
+footer .name{font-family:var(--serif);font-size:1.7rem;font-weight:700;color:#f3ecdc}
+footer h4{margin:0 0 14px;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brass2)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{color:inherit;text-decoration:none;padding:6px 0;display:inline-block;min-height:32px}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-phone{font-size:1.25rem;font-weight:800;color:#f3ecdc}
+footer .copybtn{border-color:rgba(238,240,234,.35);color:rgba(238,240,234,.85);margin-top:8px}
+.foot-base{border-top:1px solid rgba(238,240,234,.16);margin-top:40px;padding-top:22px;
+  display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:.85rem;color:rgba(238,240,234,.55)}
+.foot-base .links{display:flex;gap:22px}
+.foot-base button{background:none;border:0;color:inherit;font:inherit;padding:6px 0;min-height:36px;cursor:pointer}
+.foot-base button:hover{color:#fff;text-decoration:underline}
+@media(max-width:820px){.foot{grid-template-columns:1fr;gap:28px}}
+
+/* dock */
+.dock{position:fixed;left:50%;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:translate(-50%,140%);z-index:50;display:none;gap:6px;background:var(--navy);
+  border:1px solid rgba(211,171,99,.5);border-radius:999px;padding:7px;box-shadow:0 18px 44px rgba(7,23,38,.4);
+  transition:transform .35s ease}
+.dock.show{transform:translate(-50%,0)}
+.dock a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#e9e2d2;text-decoration:none}
+.dock a svg{width:23px;height:23px}
+.dock a.primary{background:var(--brass);color:#fff}
+@media(max-width:860px){.dock{display:flex}}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:80;display:none;align-items:flex-end;justify-content:center;
+  background:rgba(7,23,38,.62);padding:16px}
+.modal.open{display:flex}
+.modal-card{background:var(--card);color:var(--ink);border-radius:22px;max-width:640px;width:100%;
+  max-height:min(82vh,760px);overflow:auto;padding:30px;box-shadow:var(--shadow)}
+.modal-card h3{font-size:2rem;margin-bottom:14px}
+.modal-card p{color:var(--muted);font-size:.95rem;margin-bottom:12px}
+.modal-close{float:right;background:none;border:1px solid var(--line);border-radius:50%;
+  width:44px;height:44px;font-size:1.15rem;color:var(--ink)}
+@media(min-width:700px){.modal{align-items:center}}
+
+.reveal{opacity:1;transform:none}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .dock,.faq-a,.faq-q .ic,.btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="concept" id="conceptBar">
+  <div class="wrap">
+    <p><b>Concept preview.</b> Photos are placeholders until Strickland supplies real job photos. Details shown are the verified listing facts.</p>
+    <button type="button" id="conceptClose" aria-label="Dismiss concept preview note">&times;</button>
+  </div>
+</div>
+
+<header>
+  <div class="wrap head">
+    <a class="brand" href="#top" aria-label="Strickland HVAC Company Inc, home">
+      <span class="mono" aria-hidden="true">S</span>
+      <span><span class="name">Strickland</span><br><span class="sub">HVAC Company Inc</span></span>
+    </a>
+    <nav aria-label="Page sections">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#book">Service area</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn-ghost" href="sms:+19126582585">Text us</a>
+      <a class="btn btn-brass" href="tel:+19126582585">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        912-658-2585
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Savannah, Georgia</p>
+        <h1>Heating &amp; cooling, handled <em>the Savannah way.</em></h1>
+        <p class="lede">Strickland HVAC Company Inc serves Savannah homes around the clock. Tell us what your system is doing, and we will take it from there.</p>
+        <div class="trustline">
+          <span class="pill">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+            5.0 <span class="dim">· 82 Google reviews</span>
+          </span>
+          <span class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Open 24 hours
+          </span>
+          <span class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Savannah, GA
+          </span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-navy" href="tel:+19126582585">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call now
+          </a>
+          <a class="btn btn-ghost" href="#book">Request service</a>
+        </div>
+        <div class="copyrow">
+          <span>Prefer to save the number?</span>
+          <a href="tel:+19126582585">912-658-2585</a>
+          <button type="button" class="copybtn" data-copy="912-658-2585">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy number</span>
+          </button>
+        </div>
+      </div>
+      <div class="arch">
+        <div class="arch-frame" role="img" aria-label="Photo placeholder for a Strickland HVAC technician at work in Savannah">
+          <span class="ring" aria-hidden="true">S</span>
+          <span class="ph-t">Photo placeholder</span>
+          <span class="ph-s">A real Strickland technician or truck photo belongs here.</span>
+        </div>
+        <div class="arch-badge">
+          <div>
+            <div class="big">5.0</div>
+            <div class="stars" aria-hidden="true">★★★★★</div>
+            <div class="cap">82 Google reviews</div>
+          </div>
+          <div class="div" aria-hidden="true"></div>
+          <div class="hrs">Open 24 hours<span>Call or text anytime</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+        <div><b>5.0 on Google</b><span>Across 82 reviews</span></div>
+      </div>
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <div><b>Open 24 hours</b><span>Day or night, call or text</span></div>
+      </div>
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div><b>Savannah based</b><span>Serving Savannah, GA</span></div>
+      </div>
+      <div class="cell">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <div><b>Call or text</b><span>912-658-2585</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROBLEM -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Start here</p>
+        <h2>What is your system doing?</h2>
+        <p class="lede">Pick the closest match. It fills in the request form below, so you do not have to explain it twice.</p>
+      </div>
+      <div class="symptoms">
+        <button type="button" class="symptom reveal" data-service="AC not cooling">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4 6l16 12M20 6L4 18M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5"/></svg>
+          <b>The AC is not cooling</b>
+          <span>Warm air, weak airflow, or the house will not reach the set temperature.</span>
+          <span class="go">Start a request →</span>
+        </button>
+        <button type="button" class="symptom reveal" data-service="Heating problem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4.4 0 7-2.8 7-6.5 0-3-2-5.4-3.6-7.3C14 6.4 13 4.6 13 2c-3 2-5 4.6-5 7.5 0 1 .2 1.9.6 2.7C7.6 11.4 7 10.2 7 8.5 5.8 10 5 11.7 5 13.7 5 18.2 7.6 22 12 22z"/></svg>
+          <b>The heat is not keeping up</b>
+          <span>Cold rooms, short cycling, or a system that will not start.</span>
+          <span class="go">Start a request →</span>
+        </button>
+        <button type="button" class="symptom reveal" data-service="System check or maintenance">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18v3h3l5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>
+          <b>It needs a check-up</b>
+          <span>Seasonal maintenance, a strange noise, or a second opinion.</span>
+          <span class="go">Start a request →</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Services</p>
+        <h2>Cooling, heating, and care for the system you have.</h2>
+        <p class="lede">Straightforward help for Savannah homes. Call or text and describe the problem in your own words.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <span class="num">No. 1</span>
+          <h3>Cooling</h3>
+          <p>When the house will not cool down, start with a call. Describe what changed and when it started.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>AC not cooling or blowing warm</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Weak airflow or uneven rooms</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>System running non-stop</li>
+          </ul>
+          <button type="button" class="btn btn-ghost" data-service="AC not cooling">Request cooling help</button>
+        </article>
+        <article class="svc reveal">
+          <span class="num">No. 2</span>
+          <h3>Heating</h3>
+          <p>Cold nights in Savannah still bite. If the heat is unreliable, get it looked at before it quits.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Heat not starting or cutting out</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Cold spots around the house</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>New noises or smells</li>
+          </ul>
+          <button type="button" class="btn btn-ghost" data-service="Heating problem">Request heating help</button>
+        </article>
+        <article class="svc reveal">
+          <span class="num">No. 3</span>
+          <h3>Maintenance &amp; replacement</h3>
+          <p>Keep a good system running well, or talk through options when repair stops making sense.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Seasonal system check</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Questions about an aging system</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Replacement conversation</li>
+          </ul>
+          <button type="button" class="btn btn-ghost" data-service="System check or maintenance">Request a check-up</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW + PROOF -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">How it works</p>
+        <h2>Three steps, no runaround.</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="n">1</div>
+          <h3>Call or text</h3>
+          <p>Reach Strickland at <a href="tel:+19126582585"><b>912-658-2585</b></a>, any hour. The listing shows open 24 hours, so a late-night problem does not have to wait for morning.</p>
+        </div>
+        <div class="step reveal">
+          <div class="n">2</div>
+          <h3>Describe the problem</h3>
+          <p>What the system is doing, when it started, and your Savannah ZIP code. The form below packages it into one text for you.</p>
+        </div>
+        <div class="step reveal">
+          <div class="n">3</div>
+          <h3>Agree the next step</h3>
+          <p>Strickland confirms timing and what happens next directly with you, before any work begins.</p>
+        </div>
+      </div>
+
+      <div class="proof reveal">
+        <div>
+          <p class="eyebrow">The record so far</p>
+          <h2>Rated 5.0 by Savannah customers.</h2>
+          <p class="lede">That is the full count from the Google listing: 82 reviews, averaging a perfect 5.0. No cherry-picked quotes here. Check the listing and read them yourself.</p>
+        </div>
+        <div class="counts">
+          <div class="count"><div class="v">5.0</div><div class="k">Google rating</div></div>
+          <div class="count"><div class="v">82</div><div class="k">Google reviews</div></div>
+          <div class="count"><div class="v">24h</div><div class="k">Open, per the listing</div></div>
+          <div class="count"><div class="v">SAV</div><div class="k">Savannah, Georgia</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="book" id="book">
+    <div class="wrap book-grid">
+      <div class="book-side reveal">
+        <p class="eyebrow">Request service</p>
+        <h2 style="margin:10px 0 12px">Serving Savannah, Georgia.</h2>
+        <p class="lede">The form builds a ready-to-send text to Strickland. You review it in your messages app and tap send. Nothing is submitted behind your back.</p>
+        <span class="area-chip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Savannah, GA
+        </span>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span><b>Open 24 hours.</b> Send the text whenever the problem shows up.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19l-5-4.36 6.6-.57z"/></svg>
+            <span><b>5.0 from 82 Google reviews.</b> The rating travels with the name.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span><b>Rather talk?</b> Call <a href="tel:+19126582585"><b>912-658-2585</b></a> instead.</span>
+          </li>
+        </ul>
+      </div>
+
+      <form id="requestForm" novalidate>
+        <h3>Text Strickland your request</h3>
+        <p class="sub">Four quick fields. The button opens your messages app with everything filled in.</p>
+
+        <fieldset>
+          <legend>What do you need?</legend>
+          <div class="chips" id="serviceChips">
+            <button type="button" class="chip" data-value="AC not cooling" aria-pressed="false">AC not cooling</button>
+            <button type="button" class="chip" data-value="Heating problem" aria-pressed="false">Heating problem</button>
+            <button type="button" class="chip" data-value="System check or maintenance" aria-pressed="false">Check-up / maintenance</button>
+            <button type="button" class="chip" data-value="Replacement question" aria-pressed="false">Replacement question</button>
+            <button type="button" class="chip" data-value="Something else" aria-pressed="false">Something else</button>
+          </div>
+          <p class="error" id="err-service">Pick the closest match so Strickland knows what to expect.</p>
+        </fieldset>
+
+        <div class="fields">
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input type="text" id="f-name" name="name" autocomplete="name" placeholder="e.g. Jordan Lee">
+            <p class="error" id="err-name">Please add your name.</p>
+          </div>
+          <div class="field">
+            <label for="f-phone">Your phone</label>
+            <input type="tel" id="f-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(912) 555-0100">
+            <p class="error" id="err-phone">Please add a valid 10-digit phone number.</p>
+          </div>
+          <div class="field">
+            <label for="f-zip">ZIP code</label>
+            <input type="text" id="f-zip" name="zip" autocomplete="postal-code" inputmode="numeric" maxlength="5" placeholder="31401">
+            <p class="error" id="err-zip">Please add your 5-digit ZIP code.</p>
+          </div>
+          <div class="field">
+            <label for="f-when">When suits you? <span class="hint">(optional)</span></label>
+            <input type="text" id="f-when" name="when" placeholder="e.g. Today, after 4pm">
+          </div>
+          <div class="field full">
+            <label for="f-notes">Anything else? <span class="hint">(optional)</span></label>
+            <textarea id="f-notes" name="notes" placeholder="What the system is doing, when it started, gate or pet notes…"></textarea>
+          </div>
+        </div>
+
+        <label class="consent" for="f-consent">
+          <input type="checkbox" id="f-consent" aria-label="I agree that Strickland HVAC Company Inc may text or call me about this request">
+          <span>I agree that Strickland HVAC Company Inc may text or call me about this request at the number above. Message and data rates may apply. Reply STOP to opt out.</span>
+        </label>
+        <p class="error" id="err-consent" style="margin:-10px 0 14px">Please tick the consent box so Strickland can reply by text or call.</p>
+
+        <button type="submit" class="btn btn-brass">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          Prepare my text to 912-658-2585
+        </button>
+        <p class="form-note">Opens your messages app. You press send, so you stay in control.</p>
+
+        <div class="prepared" id="prepared" aria-live="polite">
+          <b>Your request is ready.</b>
+          <p style="color:var(--muted);font-size:.92rem;margin-top:6px">If your messages app did not open, copy this and text it to 912-658-2585, or just call.</p>
+          <pre id="preparedText"></pre>
+          <div class="row">
+            <button type="button" class="btn btn-navy" id="copyRequest">Copy request</button>
+            <a class="btn btn-ghost" href="tel:+19126582585">Call instead</a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Questions</p>
+        <h2>Before you call.</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">Are you really open 24 hours?
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-a"><div><p>The Google listing for Strickland HVAC Company Inc shows open 24 hours. Call or text <a href="tel:+19126582585"><b>912-658-2585</b></a> whenever the problem shows up, and Strickland will confirm the next step with you directly.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">Which areas do you serve?
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-a"><div><p>Savannah, Georgia. If you are just outside the city, include your ZIP code in the request text and ask. Strickland will tell you plainly whether they can help.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">How does the request form work?
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-a"><div><p>It does not submit anything to a server. It writes a text message with your name, phone, ZIP, and the problem, then opens your messages app addressed to 912-658-2585. You review it and tap send. If the app does not open, you can copy the same text and send it yourself, or call.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">What should I have ready when I call?
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-a"><div><p>Your ZIP code, what the system is doing, and when it started. If you know the age of the system or when it was last serviced, that helps too, but it is not required to start the conversation.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">Where can I read the reviews?
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-a"><div><p>Search Google for Strickland HVAC Company Inc in Savannah. The listing shows a 5.0 rating across 82 reviews. This page shows the count only, so what you read there is the customers' own words.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--brass2)">Savannah · Open 24 hours</p>
+      <h2>Too hot, too cold, <em>or just not right?</em></h2>
+      <p class="lede">One call or text starts it. Strickland HVAC Company Inc, rated 5.0 from 82 Google reviews.</p>
+      <div class="hero-cta">
+        <a class="btn btn-brass" href="tel:+19126582585">Call 912-658-2585</a>
+        <a class="btn btn-ghost" href="#book">Request service</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="name">Strickland HVAC Company Inc</div>
+        <p style="margin-top:10px;max-width:38ch">Heating and cooling for Savannah, Georgia. Rated 5.0 from 82 Google reviews. Open 24 hours.</p>
+        <p style="margin-top:14px">Instagram: @stricklandhvaccompany</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a class="foot-phone" href="tel:+19126582585">912-658-2585</a><br>
+        <button type="button" class="copybtn" data-copy="912-658-2585">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span>Copy number</span>
+        </button>
+        <ul style="margin-top:12px">
+          <li><a href="sms:+19126582585">Send a text</a></li>
+          <li><a href="#book">Request service</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service area &amp; hours</h4>
+        <ul>
+          <li>Savannah, GA</li>
+          <li>Open 24 hours</li>
+          <li>Georgia license no.: [to be added]</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Strickland HVAC Company Inc. Concept preview site.</span>
+      <span class="links">
+        <button type="button" data-modal="privacyModal">Privacy Policy</button>
+        <button type="button" data-modal="termsModal">Terms &amp; Conditions</button>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- mobile dock -->
+<nav class="dock" id="dock" aria-label="Quick contact">
+  <a class="primary" href="tel:+19126582585" aria-label="Call Strickland HVAC at 912-658-2585">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+  <a href="sms:+19126582585" aria-label="Text Strickland HVAC at 912-658-2585">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  </a>
+  <a href="#book" aria-label="Book service, go to the request form">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+  </a>
+</nav>
+
+<!-- modals -->
+<div class="modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close aria-label="Close privacy policy">&times;</button>
+    <h3 id="privacyTitle">Privacy Policy</h3>
+    <p>This concept site does not collect, store, or transmit your information to a server. The request form runs entirely in your browser and prepares a text message in your own messages app. Nothing is sent until you tap send.</p>
+    <p>When you text or call 912-658-2585, Strickland HVAC Company Inc receives the details you choose to share, such as your name, phone number, ZIP code, and a description of the problem. Those details are used to respond to your request and arrange service.</p>
+    <p>By ticking the consent box on the form, you agree that Strickland HVAC Company Inc may text or call you about your request at the number you provide. Message and data rates may apply. Reply STOP to opt out of texts.</p>
+    <p>This page sets no advertising cookies and runs no trackers. Before this site goes live, Strickland should replace this summary with its own full privacy policy, including how long customer messages are kept and who they are shared with.</p>
+  </div>
+</div>
+<div class="modal" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+  <div class="modal-card">
+    <button type="button" class="modal-close" data-close aria-label="Close terms and conditions">&times;</button>
+    <h3 id="termsTitle">Terms &amp; Conditions</h3>
+    <p>This is a concept preview website for Strickland HVAC Company Inc, Savannah, GA. Business details shown, including the 5.0 Google rating from 82 reviews and 24-hour opening, come from the public listing and should be confirmed before launch.</p>
+    <p>Submitting the request form prepares a text message. It does not book an appointment. Service is only arranged once Strickland confirms timing and scope with you directly by phone or text.</p>
+    <p>Any pricing, estimates, or scope of work are agreed with Strickland directly before work begins. Nothing on this page is a quote or a guarantee of availability at a particular time.</p>
+    <p>The Georgia license number shown in the footer is a placeholder to be completed by the business before this site goes live.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var PHONE = "912-658-2585";
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* concept bar */
+  var bar = document.getElementById("conceptBar");
+  document.getElementById("conceptClose").addEventListener("click", function(){ bar.hidden = true; });
+
+  /* copy number */
+  function copyText(text, btn){
+    function done(){
+      if(!btn) return;
+      var label = btn.querySelector("span") || btn;
+      var old = label.textContent;
+      label.textContent = "Copied";
+      btn.classList.add("done");
+      setTimeout(function(){ label.textContent = old; btn.classList.remove("done"); }, 2000);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); } catch(e){}
+      document.body.removeChild(ta); done();
+    }
+  }
+  document.querySelectorAll("[data-copy]").forEach(function(btn){
+    btn.addEventListener("click", function(){ copyText(btn.getAttribute("data-copy"), btn); });
+  });
+
+  /* service chips */
+  var selectedService = "";
+  var chips = Array.prototype.slice.call(document.querySelectorAll("#serviceChips .chip"));
+  function selectService(value){
+    selectedService = value;
+    chips.forEach(function(c){
+      c.setAttribute("aria-pressed", c.getAttribute("data-value") === value ? "true" : "false");
+    });
+    document.getElementById("err-service").classList.remove("show");
+  }
+  chips.forEach(function(c){
+    c.addEventListener("click", function(){ selectService(c.getAttribute("data-value")); });
+  });
+  document.querySelectorAll("[data-service]").forEach(function(el){
+    el.addEventListener("click", function(){
+      selectService(el.getAttribute("data-service"));
+      document.getElementById("book").scrollIntoView({behavior:"smooth", block:"start"});
+      setTimeout(function(){ document.getElementById("f-name").focus({preventScroll:true}); }, 650);
+    });
+  });
+
+  /* form */
+  var form = document.getElementById("requestForm");
+  function setError(id, input, bad){
+    document.getElementById(id).classList.toggle("show", bad);
+    if(input) input.setAttribute("aria-invalid", bad ? "true" : "false");
+    return !bad;
+  }
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("f-name");
+    var phone = document.getElementById("f-phone");
+    var zip = document.getElementById("f-zip");
+    var when = document.getElementById("f-when");
+    var notes = document.getElementById("f-notes");
+    var consent = document.getElementById("f-consent");
+
+    var ok = true, firstBad = null;
+    if(!selectedService){ document.getElementById("err-service").classList.add("show"); ok = false; firstBad = firstBad || chips[0]; }
+    if(!setError("err-name", name, name.value.trim().length < 2)){ ok = false; firstBad = firstBad || name; }
+    var digits = phone.value.replace(/\D/g, "");
+    if(digits.length === 11 && digits.charAt(0) === "1") digits = digits.slice(1);
+    if(!setError("err-phone", phone, digits.length !== 10)){ ok = false; firstBad = firstBad || phone; }
+    if(!setError("err-zip", zip, !/^\d{5}$/.test(zip.value.trim()))){ ok = false; firstBad = firstBad || zip; }
+    if(!setError("err-consent", null, !consent.checked)){ ok = false; firstBad = firstBad || consent; }
+    if(!ok){ if(firstBad) firstBad.focus(); return; }
+
+    var lines = [
+      "Hi Strickland HVAC, this is " + name.value.trim() + ".",
+      "I need help with: " + selectedService + ".",
+      "ZIP: " + zip.value.trim(),
+      "Callback number: " + phone.value.trim()
+    ];
+    if(when.value.trim()) lines.push("Preferred time: " + when.value.trim());
+    if(notes.value.trim()) lines.push("Details: " + notes.value.trim());
+    var body = lines.join("\n");
+
+    document.getElementById("preparedText").textContent = body;
+    var prepared = document.getElementById("prepared");
+    prepared.classList.add("show");
+    prepared.scrollIntoView({behavior:"smooth", block:"nearest"});
+
+    var smsLink = document.createElement("a");
+    smsLink.href = "sms:+19126582585?&body=" + encodeURIComponent(body);
+    document.body.appendChild(smsLink);
+    smsLink.click();
+    document.body.removeChild(smsLink);
+  });
+  document.getElementById("copyRequest").addEventListener("click", function(){
+    copyText(document.getElementById("preparedText").textContent, this);
+  });
+  ["f-name","f-phone","f-zip"].forEach(function(id){
+    document.getElementById(id).addEventListener("input", function(){
+      this.setAttribute("aria-invalid","false");
+      document.getElementById("err-" + id.slice(2)).classList.remove("show");
+    });
+  });
+  document.getElementById("f-consent").addEventListener("change", function(){
+    document.getElementById("err-consent").classList.remove("show");
+  });
+
+  /* faq */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var btn = item.querySelector(".faq-q");
+    btn.addEventListener("click", function(){
+      var open = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* modals + dock visibility */
+  var dock = document.getElementById("dock");
+  var modalOpen = false, formFocused = false;
+  function updateDock(){
+    dock.classList.toggle("show", !modalOpen && !formFocused);
+  }
+  window.addEventListener("scroll", updateDock, {passive:true});
+  updateDock();
+
+  form.addEventListener("focusin", function(){ formFocused = true; updateDock(); });
+  form.addEventListener("focusout", function(){
+    setTimeout(function(){ formFocused = form.contains(document.activeElement); updateDock(); }, 60);
+  });
+
+  var lastFocus = null;
+  function openModal(id){
+    lastFocus = document.activeElement;
+    document.getElementById(id).classList.add("open");
+    modalOpen = true; updateDock();
+    document.querySelector("#" + id + " .modal-close").focus();
+  }
+  function closeModals(){
+    document.querySelectorAll(".modal.open").forEach(function(m){ m.classList.remove("open"); });
+    modalOpen = false; updateDock();
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll("[data-modal]").forEach(function(btn){
+    btn.addEventListener("click", function(){ openModal(btn.getAttribute("data-modal")); });
+  });
+  document.querySelectorAll(".modal").forEach(function(m){
+    m.addEventListener("click", function(e){ if(e.target === m) closeModals(); });
+    m.querySelector("[data-close]").addEventListener("click", closeModals);
+  });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeModals(); });
+
+  /* reveal */
+  var els = document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold:.12});
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>
